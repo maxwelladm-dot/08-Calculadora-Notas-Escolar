@@ -1,0 +1,17 @@
+# Python - Arquivos temporários de execução
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de Dados (Opcional)
+# Se você quiser que o seu Excel de teste NÃO suba para o GitHub, 
+# mantenha a linha abaixo. Se quiser que ele suba como exemplo, coloque um # na frente.
+notas_turma.csv
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Ambiente Virtual (Caso você use no futuro)
+venv/
+env/
